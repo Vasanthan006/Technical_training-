@@ -1,0 +1,185 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Inspect Local Git Status",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				".\\springjpa",
+				"status",
+				"--short",
+				"--branch"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Check Git Commit Identity",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"config",
+				"--global",
+				"--get",
+				"user.name"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Check Git Commit Email",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"config",
+				"--global",
+				"--get",
+				"user.email"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Initialize Student API Git",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				".\\springjpa",
+				"init",
+				"-b",
+				"main"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Stage Student API Files",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				".\\springjpa",
+				"add",
+				"-A"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Review Staged Files",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				".\\springjpa",
+				"status",
+				"--short"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Review Staged Change Summary",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				".\\springjpa",
+				"diff",
+				"--cached",
+				"--stat"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Commit Student API Project",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				".\\springjpa",
+				"commit",
+				"-m",
+				"Add Student Management REST API",
+				"-m",
+				"Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Add GitHub Origin",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				".\\springjpa",
+				"remote",
+				"add",
+				"origin",
+				"https://github.com/Nadish2507/IOC.git"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Push Student API to GitHub",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				".\\springjpa",
+				"push",
+				"-u",
+				"origin",
+				"main"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Verify Push Status",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				".\\springjpa",
+				"status",
+				"--short",
+				"--branch"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Test Student API",
+			"type": "shell",
+			"command": ".\\springjpa\\gradlew.bat",
+			"args": [
+				"-p",
+				"springjpa",
+				"test"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "test"
+		},
+		{
+			"label": "Check API Code Changes",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"-C",
+				".\\springjpa",
+				"status",
+				"--short"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
